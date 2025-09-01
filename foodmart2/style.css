@@ -1,0 +1,513 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nata+Sans:wght@100..900&display=swap");
+
+.product {
+  display: flex;
+  height: 530px;
+  gap: 30px;
+  justify-content: center;
+}
+
+#link {
+  text-decoration: none;
+  color: #5c5b5b;
+  padding-left: 30px;
+}
+
+#link:hover {
+  color: black;
+}
+
+#ct-text1 {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-weight: lighter;
+  font-size: 12px;
+}
+
+#ct-text2 {
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.p1 {
+  background-color: rgb(230, 243, 250);
+  padding: 30px;
+  padding-top: 50px;
+  border-radius: 10px;
+  width: 850px;
+}
+
+#Ptext {
+  color: rgb(255, 213, 0);
+  font-family: "Times New Roman", Times, serif;
+}
+
+#Ptext2 {
+  font-size: 45px;
+  font-family: "Nunito", sans-serif;
+  font-weight: bold;
+}
+
+#Ptext3 {
+  font-size: smaller;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: lighter;
+  color: gray;
+  letter-spacing: 1px;
+}
+
+#Pbutton {
+  background-color: transparent;
+  border-radius: 5px;
+  border-width: 0.5px;
+  border-color: black;
+  padding: 10px 15px 10px 15px;
+  font-size: small;
+  position: relative;
+  top: -180px;
+}
+
+#Pimg {
+  position: relative;
+  top: -270px;
+  left: 300px;
+  width: 40%;
+}
+
+.blocka {
+  background-color: rgb(237, 245, 228);
+  padding: 30px;
+  border-radius: 10px;
+  width: 500px;
+  height: 250px;
+  position: relative;
+}
+
+.blockb {
+  background-color: rgb(250, 236, 232);
+  padding: 30px;
+  border-radius: 10px;
+  width: 500px;
+  margin-top: 30px;
+  height: 250px;
+  position: relative;
+}
+
+#P3img {
+  position: absolute;
+  top: 20px;
+  left: 270px;
+  width: 45%;
+}
+
+#P2img {
+  position: absolute;
+  top: 42px;
+  left: 252px;
+  width: 50%;
+}
+
+#p2text {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 25px;
+}
+
+.categ-cards {
+  height: 200px;
+  width: 200px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px,
+    rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+  border-radius: 20px;
+  padding: 10px;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.7s ease, box-shadow 0.3s ease;
+}
+
+.categ-cards:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transform: translateY(-10px);
+}
+
+.brand-cards {
+  height: 100px;
+  width: 300px;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px,
+    rgba(17, 17, 26, 0.05) 0px 8px 32px;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.b-imgbox1 {
+  background-image: url(images/product-thumb-11.jpg);
+  background-size: contain;
+  height: 80px;
+  width: 90px;
+  border-radius: 10px;
+}
+
+.b-imgbox2 {
+  background-image: url(images/product-thumb-12.jpg);
+  background-size: contain;
+  height: 80px;
+  width: 90px;
+  border-radius: 10px;
+}
+
+.b-imgbox3 {
+  background-image: url(images/product-thumb-13.jpg);
+  background-size: contain;
+  height: 80px;
+  width: 90px;
+  border-radius: 10px;
+}
+
+.b-imgbox4 {
+  background-image: url(images/product-thumb-14.jpg);
+  background-size: contain;
+  height: 80px;
+  width: 90px;
+  border-radius: 10px;
+}
+
+.product2 {
+  display: flex;
+  height: 300px;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 120px;
+}
+.pr1 {
+  background-color: rgb(250, 236, 232);
+  padding: 30px;
+  padding-top: 40px;
+  border-radius: 10px;
+  width: 1400px;
+  height: 250px;
+  position: relative;
+}
+
+#Prtext {
+  color: rgb(255, 196, 63);
+  font-family: "Times New Roman", Times, serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+#Prtext2 {
+  font-size: 30px;
+  font-family: "Nunito", sans-serif;
+  font-weight: 400;
+}
+
+#Prtext3 {
+  font-size: 14px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-weight: normal;
+  color: gray;
+  letter-spacing: 1px;
+}
+
+#Prbutton {
+  background-color: black;
+  border-radius: 5px;
+  border-width: 0px;
+  border-color: black;
+  padding: 10px 15px 10px 15px;
+  font-size: small;
+  margin-top: 10px;
+}
+
+#Ppimg {
+  position: absolute;
+  top: 35px;
+  left: 370px;
+  width: 41%;
+}
+
+.pr2 {
+  background-color: rgb(230, 243, 250);
+  padding: 30px;
+  padding-top: 40px;
+  border-radius: 10px;
+  width: 1400px;
+  height: 250px;
+  position: relative;
+}
+
+#Pp2img {
+  position: absolute;
+  top: 5px;
+  left: 370px;
+  width: 41%;
+}
+
+.register {
+  display: flex;
+  height: 500px;
+  gap: 30px;
+  justify-content: center;
+  border-radius: 30px;
+  width: 2200px;
+  margin-top: 120px;
+}
+
+.rg1 {
+  align-content: center;
+  position: relative;
+  left: 10px;
+}
+
+#rg {
+  font-size: 45px;
+}
+
+#rg2 {
+  font-size: 50px;
+  font-family: "Nata Sans", sans-serif;
+  font-size: 14px;
+  color: gray;
+  line-height: 30px;
+}
+
+.form {
+  align-content: center;
+}
+
+.textinput {
+  width: 500px;
+  padding: 10px;
+  border-radius: 10px;
+  border-width: 0px;
+}
+
+#rgbutton {
+  width: 500px;
+  padding: 10px;
+  background-color: black;
+  border-radius: 10px;
+}
+
+.thumbs {
+  display: flex;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.bigcardbox {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.product-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 15px;
+  padding: 15px;
+  width: 2000px;
+  text-align: left;
+  position: relative;
+  transition: box-shadow 0.3s ease;
+}
+.product-card:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.product-card img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 10px;
+}
+.wishlist {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  color: #aaa;
+  cursor: pointer;
+}
+.product-title {
+  font-weight: bold;
+  margin: 10px 0;
+  font-size: 15px;
+}
+.rating {
+  font-size: 14px;
+  color: #ffb400;
+  margin-bottom: 5px;
+}
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 8px 0;
+  color: #333;
+}
+.cart-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  margin-top: 10px;
+}
+.cart-controls button {
+  background: #f0f0f0;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#unit {
+  color: gray;
+  font-size: 10px;
+}
+
+.cart-controls button:hover {
+  background: #ddd;
+}
+
+#add-to-cart {
+  text-decoration: none;
+  color: gray;
+  font-size: 14px;
+}
+.add-to-cart {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.add-to-cart:hover {
+  background: #e65c00;
+}
+.tabs {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+.thumbs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 50px;
+}
+
+#headtext {
+  font-family: "Nata Sans", sans-serif;
+}
+
+.col {
+  width: 400px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.col-text {
+  padding: 15px;
+  font-family: "Nata Sans", sans-serif;
+}
+
+img {
+  width: 95%;
+}
+
+#phone {
+  position: absolute;
+  width: 22%;
+  left: 150px;
+  top: -5px;
+}
+
+#app {
+  width: 150px;
+  height: 60px;
+  padding-top: 15px;
+}
+
+.appbox {
+  background-color: #fff9eb;
+  padding-left: 500px;
+  padding-right: 50px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  justify-self: center;
+  border-radius: 50px;
+  font-family: "Nata Sans", sans-serif;
+}
+
+.smallbox {
+  margin-top: 100px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  position: relative;
+}
+
+.p-section {
+  padding-top: 50px;
+  justify-self: center;
+  padding-bottom: 30px;
+}
+
+#Btext {
+  padding: 10px 20px 10px 20px;
+  background-color: #fff9eb;
+  width: fit-content;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 13px;
+  font-family: "Nata Sans", sans-serif;
+  color: gray;
+}
+
+#Btext:hover {
+  background-color: #fad274;
+}
+
+.ptext {
+  display: flex;
+  gap: 5px;
+}
+
+.tbox {
+  padding-top: 50px;
+  display: flex;
+  justify-self: center;
+  padding-bottom: 30px;
+}
+
+.taskbox {
+  display: flex;
+  gap: 10px;
+  padding: 15px;
+}
+
+.footer {
+  display: flex;
+  padding-top: 50px;
+  justify-content: space-between;
+  padding-bottom: 50px;
+}
+
+h3 {
+  font-family: "Nata Sans", sans-serif;
+  font-weight: normal;
+  font-size: 12px;
+  color: gray;
+}
+
+#headT {
+  font-size: 18px;
+  font-size: "A";
+}
